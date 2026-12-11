@@ -1,0 +1,25 @@
+{
+  "project": "ECOBYTE",
+  "package_version": "0.1.0",
+  "status": "draft_operational",
+  "documents": [
+    "README_CONTRATOS.md",
+    "docs/integration/01_identificadores.md",
+    "docs/integration/02_estados_eventos.md",
+    "docs/integration/03_json_contract.md",
+    "docs/integration/04_mqtt_topics.md",
+    "docs/integration/05_mqtt_flujos.md",
+    "docs/integration/06_api_contract.md",
+    "docs/integration/07_database_contract.md",
+    "docs/integration/08_security_hmac.md",
+    "docs/integration/09_pin_unlock.md",
+    "docs/integration/10_gps_contract.md",
+    "docs/integration/11_error_handling.md",
+    "docs/testing/12_integration_tests.md",
+    "docs/software/guia_equipo_A.md",
+    "docs/hardware/guia_equipo_B.md",
+    "docs/decisions/decision_log.md",
+    "docs/integration/13_workflow_git.md"
+  ],
+  "warning": "Los puntos PENDIENTE requieren aprobación antes de implementación."
+}
