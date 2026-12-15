@@ -1,0 +1,649 @@
+.trucks-module {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  width: 100%;
+  color: #172033;
+}
+
+.trucks-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.trucks-summary {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.trucks-summary-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 11px;
+  color: #16834a;
+  background: #dcfce7;
+}
+
+.trucks-summary > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.trucks-summary strong {
+  font-size: 15px;
+}
+
+.trucks-summary span {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.trucks-primary-button,
+.trucks-secondary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, opacity 0.2s;
+}
+
+.trucks-primary-button {
+  color: white;
+  background: #16834a;
+}
+
+.trucks-primary-button:hover {
+  background: #116b3b;
+}
+
+.trucks-secondary-button {
+  color: #334155;
+  background: #f1f5f9;
+}
+
+.trucks-secondary-button:hover {
+  background: #e2e8f0;
+}
+
+.trucks-primary-button:disabled,
+.trucks-secondary-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.trucks-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.trucks-stat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 19px;
+  background: white;
+  border: 1px solid #e8edf3;
+  border-radius: 12px;
+}
+
+.trucks-stat-card span {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.trucks-stat-card strong {
+  color: #172033;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.trucks-message {
+  padding: 12px 15px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.trucks-error {
+  color: #b91c1c;
+  background: #fee2e2;
+}
+
+.trucks-success {
+  color: #166534;
+  background: #dcfce7;
+}
+
+.trucks-table-panel {
+  overflow: hidden;
+  background: white;
+  border: 1px solid #e8edf3;
+  border-radius: 12px;
+}
+
+.trucks-table-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px;
+  border-bottom: 1px solid #edf1f5;
+}
+
+.trucks-table-header h3 {
+  margin: 0;
+  color: #172033;
+  font-size: 16px;
+}
+
+.trucks-table-header p {
+  margin: 6px 0 0;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.trucks-table-actions {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.trucks-search {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: min(100%, 310px);
+  min-height: 40px;
+  padding: 0 12px;
+  color: #64748b;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+}
+
+.trucks-search input {
+  width: 100%;
+  border: 0;
+  outline: none;
+  color: #172033;
+  background: transparent;
+  font-size: 12px;
+}
+
+.trucks-refresh-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 9px;
+  color: #475569;
+  background: #f1f5f9;
+  cursor: pointer;
+}
+
+.trucks-refresh-button:hover {
+  background: #e2e8f0;
+}
+
+.trucks-refresh-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.trucks-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.trucks-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.trucks-table th {
+  padding: 14px 15px;
+  color: #64748b;
+  background: #f8fafc;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.trucks-table td {
+  padding: 15px;
+  border-top: 1px solid #edf1f5;
+  color: #475569;
+  font-size: 12px;
+}
+
+.trucks-table tbody tr:hover {
+  background: #fafdfb;
+}
+
+.trucks-code {
+  display: block;
+  color: #172033;
+  font-size: 13px;
+}
+
+.trucks-id {
+  display: block;
+  margin-top: 4px;
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.trucks-driver {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #475569;
+}
+
+.trucks-location {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #16834a;
+}
+
+.trucks-no-location {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.trucks-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.trucks-status > span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.trucks-status.active {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.trucks-status.inactive {
+  color: #b91c1c;
+  background: #fee2e2;
+}
+
+.trucks-row-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.trucks-action,
+.trucks-modal-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 33px;
+  height: 33px;
+  border: 0;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.trucks-action.edit {
+  color: #475569;
+  background: #f1f5f9;
+}
+
+.trucks-action.edit:hover {
+  background: #e2e8f0;
+}
+
+.trucks-action.deactivate {
+  color: #b91c1c;
+  background: #fee2e2;
+}
+
+.trucks-action.deactivate:hover {
+  background: #fecaca;
+}
+
+.trucks-action.activate {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.trucks-action.activate:hover {
+  background: #bbf7d0;
+}
+
+.trucks-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  min-height: 190px;
+  color: #64748b;
+}
+
+.trucks-empty strong {
+  color: #334155;
+  font-size: 14px;
+}
+
+.trucks-empty span {
+  font-size: 12px;
+}
+
+.trucks-table-footer {
+  padding: 13px 17px;
+  color: #64748b;
+  background: #fafafa;
+  border-top: 1px solid #edf1f5;
+  font-size: 11px;
+}
+
+.trucks-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgb(15 23 42 / 55%);
+}
+
+.trucks-modal {
+  width: min(100%, 480px);
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 24px;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 20px 60px rgb(0 0 0 / 20%);
+}
+
+.trucks-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.trucks-modal-header h3 {
+  margin: 0;
+  color: #172033;
+  font-size: 19px;
+}
+
+.trucks-modal-header p {
+  margin: 6px 0 0;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.trucks-modal-close {
+  flex-shrink: 0;
+  color: #475569;
+  background: #f1f5f9;
+}
+
+.trucks-modal-close:hover {
+  background: #e2e8f0;
+}
+
+.trucks-modal-close:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.trucks-modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.trucks-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 7px;
+}
+
+.trucks-form-group label {
+  color: #334155;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.trucks-form-group input,
+.trucks-form-group select {
+  width: 100%;
+  min-height: 42px;
+  padding: 0 12px;
+  box-sizing: border-box;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  color: #172033;
+  background: white;
+  font-size: 13px;
+}
+
+.trucks-form-group input:focus,
+.trucks-form-group select:focus {
+  border-color: #16834a;
+  box-shadow: 0 0 0 3px rgb(22 131 74 / 10%);
+}
+
+.trucks-form-hint {
+  color: #94a3b8;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.trucks-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.trucks-information {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 14px 16px;
+  border: 1px solid #dbeafe;
+  border-radius: 9px;
+  color: #1e40af;
+  background: #eff6ff;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.trucks-information svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+@media (max-width: 900px) {
+  .trucks-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .trucks-table-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .trucks-table-actions {
+    width: 100%;
+  }
+
+  .trucks-search {
+    flex: 1;
+  }
+}
+
+@media (max-width: 600px) {
+  .trucks-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .trucks-stats {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .trucks-stat-card {
+    padding: 14px;
+  }
+
+  .trucks-stat-card strong {
+    font-size: 22px;
+  }
+
+  .trucks-table-header {
+    padding: 15px;
+  }
+
+  .trucks-modal {
+    padding: 18px;
+  }
+
+  .trucks-modal-actions {
+    flex-direction: column-reverse;
+  }
+
+  .trucks-modal-actions button {
+    width: 100%;
+  }
+}
+.trucks-map-panel {
+  background: #fff;
+  border: 1px solid #e8ece8;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 22px;
+}
+
+.trucks-map-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.trucks-map-header h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+  color: #344139;
+}
+
+.trucks-map-header p {
+  margin: 0;
+  font-size: 12px;
+  color: #929b95;
+}
+
+.trucks-map-header > span {
+  font-size: 11px;
+  font-weight: 600;
+  color: #2563eb;
+  background: #eaf2fc;
+  padding: 7px 11px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+/* Botón de detalles */
+.trucks-action.detail {
+  color: #1d4ed8;
+  background: #dbeafe;
+}
+
+.trucks-action.detail:hover {
+  background: #bfdbfe;
+}
+
+/* Modal de detalles */
+.trucks-detail-modal {
+  width: min(100%, 560px);
+}
+
+.trucks-detail-content {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.trucks-detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 13px;
+  background: #f8fafc;
+  border: 1px solid #e8edf3;
+  border-radius: 9px;
+  min-width: 0;
+}
+
+.trucks-detail-item span {
+  color: #64748b;
+  font-size: 11px;
+}
+
+.trucks-detail-item strong {
+  color: #172033;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.trucks-detail-item .detail-active {
+  color: #15803d;
+}
+
+.trucks-detail-item .detail-inactive {
+  color: #b91c1c;
+}
+
+@media (max-width: 600px) {
+  .trucks-detail-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
